@@ -1,0 +1,1 @@
+Se realizara un proyecto de manera academica el cual sera utilizado como tesis para la materia Practica Profesional de la carrera Analista de Sistemas. Este proyecto sera el armado de una pagina web al cual consistira en las ventas y compras de celulares de forma online, ási como tambien los registros y facturas de la empresa en cuestion. 
